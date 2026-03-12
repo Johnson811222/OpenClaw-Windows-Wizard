@@ -1,0 +1,58 @@
+# Windows
+Thumbs.db
+Desktop.ini
+*.lnk
+
+# PowerShell
+*.ps1xml
+*.psm1
+*.psd1
+*.pssc
+*.psrc
+
+# OpenClaw
+.openclaw/
+node_modules/
+*.log
+*.tmp
+*.cache
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+
+# Temporary files
+tmp/
+temp/
+*.tmp
+*.temp
+
+# User data
+user_data/
+personal/
+private/
+secrets/
+*.secret
+*.token
+*.key
+
+# Backup files
+*.bak
+*.backup
+*.old
+
+# Logs
+logs/
+*.log
+*.logs
